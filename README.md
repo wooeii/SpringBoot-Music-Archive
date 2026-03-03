@@ -1,6 +1,6 @@
 # 🎵 SpringBoot-Music-Archive (오픈형 음원 추천 아카이브)  
 > 🌱 **Spring Boot MVC 아키텍처 및 Open API 연동 학습용 토이 프로젝트**  
-> 상세 트러블슈팅 및 아키텍처 설계 과정은 [https://www.notion.so/여기에_링크_붙여넣기](여기에_링크_붙여넣기)에서 확인하실 수 있습니다.  
+> 상세 트러블슈팅 및 아키텍처 설계 과정은 [https://www.notion.so/SpringBoot-Music-Archive-31897446a87a800f9553e384eda46096?source=copy_link]에서 확인하실 수 있습니다.  
   
 ## 1. Project Overview  
   
